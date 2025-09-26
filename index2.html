@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site de Formations</title>
+  <style>
+    /* Reset rapide */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background-color: #232f3e; /* style Amazon */
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+    }
+
+    nav#menu ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav#menu a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav#menu a:hover {
+      color: #febd69; /* accent Amazon */
+    }
+
+    main {
+      padding: 2rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      padding: 2rem;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      margin-bottom: 1rem;
+      color: #232f3e;
+    }
+
+    /* Style cartes pour les formations */
+    .formations {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 1rem;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      background-color: #131921;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    footer p {
+      margin: 0.5rem 0;
+    }
+
+    footer a {
+      color: #febd69;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ma Plateforme de Formations</h1>
+    <nav id="menu">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#projets">Formations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil">
+      <h2>Bienvenue</h2>
+      <p>Apprenez de nouvelles compétences grâce à nos formations en ligne accessibles partout et à tout moment. 🚀</p>
+    </section>
+
+    <section id="projets">
+      <h2>Nos Formations</h2>
+      <div class="formations">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x150" alt="Formation Web">
+          <h3>Développement Web</h3>
+          <p>Apprenez à créer des sites modernes avec HTML, CSS et JavaScript.</p>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x150" alt="Formation Data">
+          <h3>Data Science</h3>
+          <p>Découvrez l’analyse de données, Python et les modèles d’intelligence artificielle.</p>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x150" alt="Formation Marketing">
+          <h3>Marketing Digital</h3>
+          <p>Maîtrisez les réseaux sociaux, le SEO et les stratégies de croissance en ligne.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Vous avez une question ? Remplissez le formulaire ci-dessous :</p>
+      <form>
+        <label for="name">Nom :</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+        <label for="email">Email :</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="message">Message :</label><br>
+        <textarea id="message" name="message" rows="5" required></textarea><br><br>
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ma Plateforme de Formations</p>
+    <p><a href="#accueil">Retour en haut</a></p>
+  </footer>
+</body>
+</html>
+
+</body>
+</html>
